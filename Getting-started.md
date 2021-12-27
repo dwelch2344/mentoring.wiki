@@ -1,0 +1,5 @@
+The first one is HTML + CSS. This is the building block of the web, what you see in web browsers. And to be clear: it’s not programming. It’s markup and styling 😉 important distinction. But, it’s technical, fun, and pretty easy to get the hang of. It’s also visually satisfying because as you do things, you’ll see the screen get prettier as your pages come to life.  Chances are you’ve all seen it a bit, if you’ve been on the internet a time or two.
+
+The second one is the beginning JavaScript course (not to be confused with Java). It’s purely programming, I.e. coding and seeing results / text on the screen. But its satisfying and is the basic building block to do all the cool things in the future. 
+
+Once we cover both, you’ll have enough of a tool set that we can start talking about doing some cool things. Build a site, make an app, build a game. All sorts of options 😃 
