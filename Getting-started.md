@@ -8,9 +8,10 @@ Once we cover both, you’ll have enough of a tool set that we can start talking
 
 We’re going to use CodeAcademy to get you started. It’s free (and just worry about the free stuff) and has pretty good progression. All you need is a browser, but I’d def do it on a computer. Chromebook would be fine 
 
-HTML: https://www.codecademy.com/learn/learn-html 
+1. HTML: https://www.codecademy.com/learn/learn-html 
 
-JavaScript: https://www.codecademy.com/learn/introduction-to-javascript
+2. JavaScript: https://www.codecademy.com/learn/introduction-to-javascript
+  * Things like `iterators` + `async & await` can be pretty foreign, so don't be alarmed. Just work through it best you can. 
 
 
 Important note: doesn’t matter if you’ve done some stuff or never seen ANYTHING – this is suuuuper entry level stuff, so it should be approachable. Doesn’t mean it will all click – and that’s okay too. Do your best to understand it, work through their examples and prompts, and move through the chapters. 
